@@ -19,4 +19,4 @@ How do season and crop affect yield, profit and water efficiency?
 
 ## Run it
 Open the notebook in Google Colab, upload `seasonal_agriculture_performance_dataset.csv` and run all cells.
-Dataset source: {{where the dataset came from}}
+Dataset source: provided during the AICTE and VOIS for Tech Data Analytics internship (Edunet Foundation)
